@@ -5,3 +5,7 @@ evidence/pr8/*.csv -text
 evidence/pr8/*.json -text
 evidence/pr8_v1_1/*.csv -text
 evidence/pr8_v1_1/*.json -text
+
+evidence/pr9_v1_1/*.csv -text
+evidence/pr9_v1_1/*.json -text
+evidence/pr9_v1_1/*.md -text
