@@ -1,0 +1,2 @@
+evidence/run_*/*.json -text
+evidence/run_*/*.csv -text
